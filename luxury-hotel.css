@@ -1,0 +1,15 @@
+
+*{
+
+    margin: 0;
+    padding: 0;
+}
+
+
+.hero{
+
+height: 100vh;
+background-image: url(/luxury-classic-modern-bedroom-suite-hotel.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}

@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+</head>
+<body >
+    <header class="bg-white shadow">
+  <div class="max-w-screen-xl mx-auto px-4">
+
+    <div class="flex items-center justify-between h-16">
+
+      <!-- Logo -->
+      <img src="/Luxury-Hotel.png" class="h-10" alt="Logo">
+
+      <!-- Hamburger Button -->
+      <button id="menu-btn" class="md:hidden text-2xl">  ☰  </button>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-8 text-black font-medium">
+        <a class="hover:text-yellow-500"  href="/luxury-hotel.html">Home</a>
+        <a class="hover:text-yellow-500" href="/about.html">About</a>
+        <a class="hover:text-yellow-500" href="/rooms.html">Rooms</a>
+        <a class="hover:text-yellow-500" href="/services.html">Services</a>
+        <a class="hover:text-yellow-500" href="/Contact.html">Contact</a>
+      </nav>
+
+      <!-- Desktop Button -->
+      <button class="hidden md:flex items-center bg-yellow-500 px-4 py-2 rounded text-white hover:bg-black" data-aos="zoom-in-up" data-aos-duration="2000">
+        Book Now
+      </button>
+
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-4 py-4">
+      <a class="hover:text-yellow-500">Home</a>
+      <a class="hover:text-yellow-500">About</a>
+      <a class="hover:text-yellow-500">Rooms</a>
+      <a class="hover:text-yellow-500">Services</a>
+      <a class="hover:text-yellow-500">Contact</a>
+
+      <button class="bg-yellow-500 px-4 py-2 rounded text-white hover:bg-black" >
+        Book Now
+      </button>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- hero section start here -->
+
+
+
+ <div class="relative bg-[url('/luxury-classic-modern-bedroom-suite-hotel.jpg')] h-[500px] bg-center bg-cover bg-no-repeat">
+
+  <!-- 🔴 Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- 🔵 Content -->
+  <section class="relative z-10 text-gray-600 body-font">
+    <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+
+      <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col 
+                  md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+
+        <h1 class="title-font sm:text-6xl text-4xl mb-4 font-bold text-white" data-aos="fade-right" data-aos-duration="2000">
+          Before they sold out
+          <br class="hidden lg:inline-block">readymade gluten
+        </h1>
+
+        <p class="mb-8 leading-relaxed text-white">
+          Copper mug try-hard pitchfork pour-over freegan heirloom neutra air plant
+          cold-pressed tacos poke beard tote bag.
+        </p>
+
+        <div class="flex justify-center">
+          <button class="inline-flex text-black bg-white py-2 px-6 hover:bg-yellow-700 rounded text-lg " data-aos="zoom-in-up" data-aos-duration="2000">
+            Check availability
+          </button>
+          <button class="ml-4 inline-flex text-gray-700 bg-gray-100 py-2 px-6 hover:bg-yellow-700 rounded text-lg" data-aos="zoom-in-up" data-aos-duration="2000">
+            Contact Us
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+
+<!-- About us -->
+
+
+<section class="text-gray-600 body-font overflow-hidden">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="lg:w-4/5 mx-auto flex flex-wrap">
+      <img alt="ecommerce" class="lg:w-1/2 w-full lg:h-auto h-64 object-cover object-center rounded" src="/Abouts us image.jpg">
+      <div class="lg:w-1/2 w-full lg:pl-10 lg:py-6 mt-6 lg:mt-0">
+        <h2 class="text-sm title-font text-yellow-700 tracking-widest font-bold">ABOUT US</h2>
+        <h1 class="text-gray-900 text-3xl title-font font-medium mb-1">New York City's finest luxury apartment</h1>
+        
+        <p class=" pt-[15px] pb-[10px]">A hotel is a place that charges people to stay for a brief period of time. </p>
+
+        <p class="leading-relaxed">Inside a hotel room, amenities can range from a low-cost mattress in a small room to enormous suites with larger. kitchen appliances, cushioned chairs, a flat-screen television, and en-suite bathrooms.</p>
+        <div class="flex mt-6 items-center pb-5 border-b-2 border-gray-100 mb-5">         
+         
+        </div>
+
+        <div class="flex">
+          
+          <button class="text-orange-800 bg-white border-2 py-2 px-6 focus:outline-none hover:bg-gray-100 rounded" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="2000">Discover More</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Statistic - YEARS OF SERVICE section -->
+
+
+<section class="text-white body-font bg-yellow-700">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4 text-center">
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-white">8</h2>
+        <p class="leading-relaxed">YEARS OF SERVICE</p>
+      </div>
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-white">340</h2>
+        <p class="leading-relaxed">SQ.METER AREA</p>
+      </div>
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-white">45</h2>
+        <p class="leading-relaxed">NICE ROOMS</p>
+      </div>
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-white">4500</h2>
+        <p class="leading-relaxed">HAPPY VISITORS</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Luxurious Services section -->
+
+<section class="text-gray-600 body-font bg-black">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col" >
+      <div class="h-1 bg-gray-200 rounded overflow-hidden">
+        <div class="w-24 h-full bg-yellow-700"></div>
+      </div>
+      <div class="flex flex-wrap sm:flex-row flex-col py-6 mb-12" >
+        <h1 class="sm:w-2/5 text-white font-medium title-font text-2xl mb-2 sm:mb-0">Luxurious Services</h1>
+        <p class="sm:w-3/5 leading-relaxed text-base sm:pl-10 pl-0 text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, maiores? </p>
+      </div>
+    </div>
+    <div class="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="zoom-in-up" data-aos-duration="1500">
+        <div class="rounded-lg h-64 overflow-hidden">
+          <img alt="content" class="object-cover object-center h-full w-full" src="/high-angle-table-with-cutlery-plates.jpg">
+        </div>
+        <h2 class="text-xl font-medium title-font text-white mt-5">In-room Dining</h2>
+        <p class="text-base leading-relaxed mt-2 text-white"> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet inventore delectus facere natus atque animi placeat. Mollitia repudiandae odit dolor!</p>
+        <a class="text-yellow-700 inline-flex items-center mt-3">Learn More
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="zoom-in-up" data-aos-duration="1500">
+        <div class="rounded-lg h-64 overflow-hidden">
+          <img alt="content" class="object-cover object-center h-full w-full" src="/tourist-giving-passport-receptionist.jpg">
+        </div>
+        <h2 class="text-xl font-medium title-font text-white mt-5">Concierge Service</h2>
+        <p class="text-base leading-relaxed mt-2 text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis praesentium eligendi sapiente officiis explicabo recusandae maiores sint eveniet distinctio aliquam? </p>
+        <a class="text-yellow-700 inline-flex items-center mt-3">Learn More
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="zoom-in-up" data-aos-duration="1500">
+        <div class="rounded-lg h-64 overflow-hidden">
+          <img alt="content" class="object-cover object-center h-full w-full" src="ocean-travel-modern-nobody-infinity.jpg">
+        </div>
+        <h2 class="text-xl font-medium title-font text-white mt-5">Private Pools</h2>
+        <p class="text-base leading-relaxed mt-2 text-white"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla culpa error aliquam eos fugit asperiores at sapiente, accusantium laboriosam praesentium.</p>
+        <a class="text-yellow-700 inline-flex items-center mt-3">Learn More
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--  Room and Suites section  -->
+
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+   
+   <div class="text-center">
+
+   <p class="font-bold h-15 text-yellow-700">ROOM</p>
+
+   <h3 class="font-bold font-medium text-4xl h-20">Room and Suites</h3>
+
+   </div>
+
+    <div class="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1500">
+        <div class="rounded-lg h-64 overflow-hidden">
+          <img alt="content" class="object-cover object-center h-full w-full" src="/Deluxe Suite.jpg">
+        </div>
+        <h2 class="text-xl font-medium title-font text-gray-900 mt-5">Deluxe Suite</h2>
+        <p class="text-base leading-relaxed mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem cum quibusdam suscipit non corrupti necessitatibus maiores cupiditate perferendis ratione distinctio!</p>
+        <a class="text-yellow-800 inline-flex items-center mt-3">View Room
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1500">
+        <div class="rounded-lg h-64 overflow-hidden">
+          <img alt="content" class="object-cover object-center h-full w-full" src="/Royal Suite.jpg">
+        </div>
+        <h2 class="text-xl font-medium title-font text-gray-900 mt-5">Royal Suite</h2>
+        <p class="text-base leading-relaxed mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis est incidunt explicabo totam, repudiandae fuga? Debitis deleniti rerum quasi optio.</p>
+        <a class="text-yellow-800 inline-flex items-center mt-3">View Room
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1500">
+        <div class="rounded-lg h-64 overflow-hidden">
+          <img alt="content" class="object-cover object-center h-full w-full" src="/Heritage Suite.jpg">
+        </div>
+        <h2 class="text-xl font-medium title-font text-gray-900 mt-5">Heritage Suite</h2>
+        <p class="text-base leading-relaxed mt-2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci officia architecto iure laborum quos enim, animi ea dolorum! Natus, hic.</p>
+        <a class="text-yellow-800 inline-flex items-center mt-3">View Room
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="text-center pt-[20px]">
+
+      <button class="text-orange-800 bg-white border-2 py-2 px-6 focus:outline-none hover:bg-gray-100 rounded" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="2000"> Discover More </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY section start here -->
+
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col text-center w-full mb-20">
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base h-10 font-bold text-yellow-700">SOULFUL IMAGERY</p>
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900">Glimpse of Hotel</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Enim similique recusandae itaque quidem iste tempora repellendus ullam eveniet, quas incidunt!</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative">
+          <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center" src="Rectangle-31.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">THE SUBTITLE</h2>
+            <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Shooting Stars</h1>
+            <p class="leading-relaxed">Photo booth fam kinfolk cold-pressed sriracha leggings jianbing microdosing tousled waistcoat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative">
+          <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center" src="Rectangle-32.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">THE SUBTITLE</h2>
+            <h1 class="title-font text-lg font-medium text-gray-900 mb-3">The Catalyzer</h1>
+            <p class="leading-relaxed">Photo booth fam kinfolk cold-pressed sriracha leggings jianbing microdosing tousled waistcoat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative">
+          <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center" src="Rectangle-33.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">THE SUBTITLE</h2>
+            <h1 class="title-font text-lg font-medium text-gray-900 mb-3">The 400 Blows</h1>
+            <p class="leading-relaxed">Photo booth fam kinfolk cold-pressed sriracha leggings jianbing microdosing tousled waistcoat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative">
+          <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center" src="Rectangle-34.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">THE SUBTITLE</h2>
+            <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Neptune</h1>
+            <p class="leading-relaxed">Photo booth fam kinfolk cold-pressed sriracha leggings jianbing microdosing tousled waistcoat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative">
+          <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center" src="Rectangle-35-1.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">THE SUBTITLE</h2>
+            <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Holden Caulfield</h1>
+            <p class="leading-relaxed">Photo booth fam kinfolk cold-pressed sriracha leggings jianbing microdosing tousled waistcoat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative">
+          <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center" src="Rectangle-36.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">THE SUBTITLE</h2>
+            <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Alper Kamu</h1>
+            <p class="leading-relaxed">Photo booth fam kinfolk cold-pressed sriracha leggings jianbing microdosing tousled waistcoat.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Client’s Testimonials -->
+
+
+<section class="text-gray-600 body-font" data-aos="fade-left" data-aos-duration="2000">
+<div >
+  <p class="lg:w-2/3 mx-auto leading-relaxed text-base text-center text-yellow-700 font-bold h-10">SOULFUL IMAGERY</p>
+  <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900 text-center">Glimpse of Hotel</h1>
+</div>
+
+  <div class="container px-5 py-24 mx-auto">
+    <div class="xl:w-1/2 lg:w-3/4 w-full mx-auto text-center">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="inline-block w-8 h-8 text-gray-400 mb-8" viewBox="0 0 975.036 975.036">
+        <path d="M925.036 57.197h-304c-27.6 0-50 22.4-50 50v304c0 27.601 22.4 50 50 50h145.5c-1.9 79.601-20.4 143.3-55.4 191.2-27.6 37.8-69.399 69.1-125.3 93.8-25.7 11.3-36.8 41.7-24.8 67.101l36 76c11.6 24.399 40.3 35.1 65.1 24.399 66.2-28.6 122.101-64.8 167.7-108.8 55.601-53.7 93.7-114.3 114.3-181.9 20.601-67.6 30.9-159.8 30.9-276.8v-239c0-27.599-22.401-50-50-50zM106.036 913.497c65.4-28.5 121-64.699 166.9-108.6 56.1-53.7 94.4-114.1 115-181.2 20.6-67.1 30.899-159.6 30.899-277.5v-239c0-27.6-22.399-50-50-50h-304c-27.6 0-50 22.4-50 50v304c0 27.601 22.4 50 50 50h145.5c-1.9 79.601-20.4 143.3-55.4 191.2-27.6 37.8-69.4 69.1-125.3 93.8-25.7 11.3-36.8 41.7-24.8 67.101l35.9 75.8c11.601 24.399 40.501 35.2 65.301 24.399z"></path>
+      </svg>
+      <p class="leading-relaxed text-lg">Edison bulb retro cloud bread echo park, helvetica stumptown taiyaki taxidermy 90's cronut +1 kinfolk. Single-origin coffee ennui shaman taiyaki vape DIY tote bag drinking vinegar cronut adaptogen squid fanny pack vaporware. Man bun next level coloring book skateboard four loko knausgaard. Kitsch keffiyeh master cleanse direct trade indigo juice before they sold out gentrify plaid gastropub normcore XOXO 90's pickled cindigo jean shorts. Slow-carb next level shoindigoitch ethical authentic, yr scenester sriracha forage franzen organic drinking vinegar.</p>
+      <span class="inline-block h-1 w-10 rounded bg-indigo-500 mt-8 mb-6"></span>
+      <h2 class="text-gray-900 font-medium title-font tracking-wider text-sm">LIZA SMITH</h2>
+      <p class="text-gray-500">Manager</p>
+    </div>
+
+
+  </div>
+
+  <div class="text-center pt-[10px]">
+
+      <button class="text-orange-800 bg-white border-2 py-2 px-6 focus:outline-none hover:bg-gray-100 rounded"> Read All Testimonials </button>
+    </div>
+
+</section>
+
+<!-- HAVE A QUESTION  section start here -->
+<section class="flex flex-col md:flex-row 
+               w-full max-w-screen-xl 
+               mx-auto px-4 
+               gap-8 mt-[100px] mb-[100px]">
+
+  <!-- LEFT CONTENT -->
+  <div class="w-full md:w-1/2">
+
+    <p class="text-amber-700 font-bold mb-5">HAVE A QUESTION</p>
+
+    <h3 class="text-3xl font-bold mb-5">Reserve Your Room</h3>
+
+    <p class="mb-5">
+      We will be there to guide you in each and every step of the journey.
+    </p>
+
+    <h4 class="text-3xl mb-5">Opening Time</h4>
+
+    <p class="mb-2">Mon - Wed: 8AM - 6PM</p>
+    <p class="mb-2">Thu - Sat: 10AM - 10PM</p>
+    <p class="mb-5">Sunday: 10AM - 6PM</p>
+
+    <h3 class="text-3xl font-bold mb-5">Talk To Us Right Now!</h3>
+
+    <p class="mb-2">(+12) 123 456 7890</p>
+    <p>mail@example.com</p>
+
+  </div>
+
+  <!-- RIGHT FORM -->
+  <div class="w-full md:w-1/2">
+
+    <form class="border border-orange-100 rounded-sm p-8 shadow-lg">
+
+      <input type="text" placeholder="Full Name"
+        class="w-full py-3 border border-orange-100 rounded-sm mb-4">
+
+      <input type="email" placeholder="Email"
+        class="w-full py-3 border border-orange-100 rounded-sm mb-4">
+
+      <input type="number" placeholder="Phone Number"
+        class="w-full py-3 border border-orange-100 rounded-sm mb-4">
+
+      <textarea placeholder="Message"
+        class="w-full py-3 border border-orange-100 rounded-sm mb-5"></textarea>
+
+      <button
+        class="inline-flex text-white bg-amber-900 py-2 px-6 hover:bg-yellow-600 rounded text-lg" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="2000">
+        Book An Appointment
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!--  Footer Section start here-->
+
+
+
+
+<footer class="bg-black text-white mt-[30px] ">
+      <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="md:flex mx-auto ">
+          <div class="mb-6 md:mb-0">
+              <a href="https://rishidemos.com/" class="flex items-center">
+                  <img src="/Luxury-Hotel-1.png" class="h-7 me-3" alt="Luxury-Hotel" />
+                                   
+              </a>
+              <p class="w-90">For almost 20 years, our team of experts has 
+                 worked together with a single goal.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-4">
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Services</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">Customer Support</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">Guest Feedback</a>
+                      </li>
+                       <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">Sitemap</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">Responsible</a>
+                      </li class="mb-4">
+
+                         <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">FAQs</a>
+                      </li>
+
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Company</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline ">About Us</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">Review</a>
+                      </li>
+
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">News</a>
+                      </li>
+
+                      <li class="mb-4">
+                          <a href="https://rishidemos.com/luxury-hotel/" class="hover:underline">Contact Us</a>
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="#" class="hover:underline">Privacy Policy</a>
+                      </li>
+                      <li>
+                          <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                      </li>
+                  </ul>
+              </div>
+
+              
+
+<div class="flex mt-4 sm:justify-center sm:mt-0">  
+            <a href="#" class="text-body hover:text-heading">
+                <img src="/basil--facebook-solid.png" alt="">
+                <span class="sr-only">Facebook page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <img src="/mdi--twitter.png" alt="">
+                <span class="sr-only">Twitter</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <img src="ri--linkedin-fill.png" alt="">
+                <span class="sr-only">Linkedin</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <img src="/mdi--instagram.png" alt="">
+                <span class="sr-only">Instagram</span>
+            </a>
+          </div>
+              
+          </div>
+      </div>
+      <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+      <div class="sm:flex sm:items-center sm:justify-between">
+          <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/" class="hover:underline">Flowbite™</a>. All Rights Reserved.
+          </span>
+
+          <span>Terms of use Privacy Policy</span>
+          
+      </div>
+    </div>
+</footer>
+
+
+
+
+
+
+<script>
+  AOS.init();
+</script>
+    
+    </body>
+</html>
